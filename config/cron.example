@@ -1,0 +1,3 @@
+# Install as a crontab for an account with approved Asterisk CLI access.
+# Preview first; remove --execute to prevent live paging.
+* * * * * /usr/bin/python /opt/issabel-auto-azan/scripts/check-dhuhr.py --execute

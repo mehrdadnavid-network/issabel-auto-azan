@@ -1,0 +1,7 @@
+# Replace with a dedicated, authorized test paging group.
+PAGING_GROUP=
+PAGING_CONTEXT=app-pagegroups
+ASTERISK_BIN=/usr/sbin/asterisk
+# Relative Asterisk sound names without filename extensions.
+AZAN_AUDIO=custom/azan
+SALAVAT_AUDIO=custom/salavat
